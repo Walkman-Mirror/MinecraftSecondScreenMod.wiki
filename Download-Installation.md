@@ -3,6 +3,9 @@
 ## Download  
 All downloads can be found under http://maxgb.de/minecraftsecondscreen/files.  
 You can find latest/recommend build of universal as well as developer versions there. Of course you can compile this mod yourself, if you want to.  
+
+The Android app can be found here: https://play.google.com/store/apps/details?id=de.maxgb.android.minecraft_second_screen
+The universal app can be found here: http://maxgb.de/minecraftsecondscreen/app
   
 ## Installation and setup  
 **Requires Minecraft Forge**  
