@@ -1,16 +1,16 @@
 # Minecraft crashes with the mod
 Find the Minecraft log file. [Send it to me](#contact-me-or-send-me-something) together with a description of what you did.
 # The MSS app crashes
-If you use the Android app send be a report like this. Otherwise describe the problem to me.
+If you use the Android app send be a report like [this](#find-the-android-app-log-file). Otherwise describe the problem to [me](#contact-me-or-send-me-something).
 # App and game do not connect
 1. Check if the /getip command matches the ip you entered in the app.
 2. Check if the /getip result matches the real ip (in local networks find out your internal ip like [this](http://lifehacker.com/5833108/how-to-find-your-local-and-external-ip-address) , if your server is publicly reachable compare the right ip would be the ip you connect with within Minecraft)
 If the ip does not match, enter the right IP in the config file and restart the game
-3. If 2. did not fix it, change the value of debug_mode in the config file to true. Restart the game, reproduce the issue and send me the log file as well as the app's log file.
+3. If 2. did not fix it, change the value of debug_mode in the config file to true. Restart the game, reproduce the issue and send me the [log file](#find-the-minecraft-log-file) as well as the [app's log file](#find-the-android-app-log-file).
 # Something does not work
-Tell me what exactly does not work and preferably include a log file.
+[Tell me](#contact-me-or-send-me-something) what exactly does not work and preferably include a log file.
 # Anything else
-Tell me see How To/Contact me
+[Tell me](#contact-me-or-send-me-something) see How To/Contact me
 
 # How To
 ### Contact me or send me something
