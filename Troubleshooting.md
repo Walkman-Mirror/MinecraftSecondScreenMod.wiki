@@ -1,5 +1,5 @@
 # Minecraft crashes with the mod
-Find the Minecraft log file. Send it to me together with a description of what you did.
+Find the Minecraft log file. [Send it to me](#contact-me-or-send-me-something) together with a description of what you did.
 # The MSS app crashes
 If you use the Android app send be a report like this. Otherwise describe the problem to me.
 # App and game do not connect
